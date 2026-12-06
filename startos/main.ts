@@ -72,6 +72,9 @@ export const main = sdk.setupMain(async ({ effects }) => {
           '--bind-address=127.0.0.1',
           '--mysqlx=OFF',
           '--innodb-buffer-pool-size=128M',
+          // The official entrypoint secures root before starting the network listener.
+          // The self-signed database CA is used only within the package.
+          '--log-error-suppression-list=MY-010453,MY-010068',
         ]),
         runAsInit: true,
         env: dbEnv,
