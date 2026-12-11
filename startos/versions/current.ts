@@ -1,16 +1,14 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '6.1.1:1',
+  version: '6.1.2:0',
   releaseNotes: {
-    en_US: 'Cleaned up misleading startup warnings in the service logs.',
-    es_ES:
-      'Se corrigieron avisos engañosos de inicio en los registros del servicio.',
-    de_DE:
-      'Irreführende Startwarnungen in den Dienstprotokollen wurden behoben.',
-    pl_PL: 'Usunięto mylące ostrzeżenia rozruchowe z dzienników usługi.',
+    en_US: 'Updates nginx to 1.30.9 and fixes bugs in the notebook.',
+    es_ES: 'Actualiza nginx a 1.30.9 y corrige errores en el cuaderno.',
+    de_DE: 'Aktualisiert nginx auf 1.30.9 und behebt Fehler im Laborbuch.',
+    pl_PL: 'Aktualizuje nginx do wersji 1.30.9 i poprawia błędy w notatniku.',
     fr_FR:
-      'Les avertissements de démarrage trompeurs ont été corrigés dans les journaux du service.',
+      'Met à jour nginx vers la version 1.30.9 et corrige des erreurs du cahier.',
   },
   migrations: {
     up: async ({ effects }) => {},
