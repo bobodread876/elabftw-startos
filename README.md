@@ -21,6 +21,8 @@ eLabFTW is an electronic lab notebook for experiments, research resources and at
 
 The package pins the upstream eLabFTW and MySQL images by digest and supports x86_64 and aarch64. The application runs under the upstream non-root user. Its startup hooks initialize and upgrade the schema using eLabFTW's own commands. The package creates the first administrator through eLabFTW's user model before nginx begins serving.
 
+The official 6.1.3 ARM64 image still contains PHP 8.4.28. For that architecture the build uses [Alpine 3.25’s PHP 8.4.29 recipe](https://github.com/alpinelinux/aports/commit/abdc84a1f1bccd4c68832ca4f4faf648b606066a) and keeps the same modules. Both builds check the command-line and web runtimes before packaging.
+
 ## Volume and Data Layout
 
 | Volume | Contents |
