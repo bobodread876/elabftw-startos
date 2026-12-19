@@ -1,4 +1,4 @@
-FROM elabftw/elabimg:6.1.2@sha256:71cb56594c869430c2ae78d9a7facb766ad2a73fc815bc1742a7c81235a71b68
+FROM elabftw/elabimg:6.1.3@sha256:dbdc31dd835c7f54fd2872619f94d60a402a8265f537adc4421dbda847ec6c06
 
 COPY --chmod=755 container/start.sh /usr/local/bin/start-elabftw
 COPY --chmod=755 container/prepare.sh /usr/local/bin/prepare-elabftw
